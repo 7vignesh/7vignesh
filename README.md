@@ -66,12 +66,12 @@
 <tr>
 <td width="50%" valign="top">
 
-### 📊 [PgPulse](https://github.com/litepacks/pgpulse)
+### 📊 [PgPulse](https://github.com/7vignesh/pgpulse)
 **Terminal-based live monitoring tool for PostgreSQL** (like `top`/`htop` for Postgres). Reads `pg_stat_activity`, `pg_stat_statements`, locks, and table/index summaries with low overhead. Features a 5-slot ring buffer for 10-second activity windows and delta mode for statement stats.
 
 `JavaScript` `PostgreSQL` `TUI` `neo-blessed`
 
-**[→ github.com/litepacks/pgpulse](https://github.com/litepacks/pgpulse)**
+**[→ github.com/7vignesh/pgpulse](https://github.com/7vignesh/pgpulse)**
 
 </td>
 <td width="50%" valign="top">
